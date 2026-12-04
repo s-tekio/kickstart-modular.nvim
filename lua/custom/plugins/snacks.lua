@@ -39,7 +39,7 @@ return {
             hidden = true, -- Show .env files
             ignored = true, -- Show files listed in .gitignore
             -- Manually exclude what we never want to see
-            exclude = { '.git', 'vendor', 'node_modules', '.phpunit.result.cache', '**/cache/**', '**/log/**', '**/logs/**' },
+            exclude = { '.git', 'vendor', 'node_modules', '.phpunit.result.cache', '**/cache/**', '**/logs/**' },
           },
           grep = {
             hidden = true,
